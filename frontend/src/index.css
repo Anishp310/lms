@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+/* Global styles */
+:root {
+	--brand: #2563eb; /* blue-600 */
+	--muted: #6b7280; /* gray-500 */
+}
+
+html, body, #root {
+	height: 100%;
+}
+
+body {
+	font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+	background: radial-gradient(1000px 400px at 10% 10%, rgba(37,99,235,0.06), transparent), #f8fafc;
+	color: #0f172a;
+}
+
+.app-container {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 1.25rem;
+}
+
+.header-brand {
+	font-weight: 700;
+	letter-spacing: -0.02em;
+}
+
+.role-badge {
+	background: rgba(37,99,235,0.12);
+	color: var(--brand);
+	padding: 0.15rem 0.5rem;
+	border-radius: 9999px;
+	font-size: 0.75rem;
+	font-weight: 600;
+}
+
+.nav-button {
+	transition: all .15s ease-in-out;
+}
+.nav-button:hover { transform: translateY(-2px); }
